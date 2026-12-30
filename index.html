@@ -15,7 +15,6 @@
   --text: #212121;
   --rule: #d9d9d9;
   --menu: #1b1b1b;
-  --placeholder: #e8eaed;
   --heading: Cambria, Caladea, Georgia, serif;
   --body: "Open Sans", Arial, sans-serif;
   --brand: "Playfair Display", Georgia, serif;
@@ -90,9 +89,8 @@ img { display: block; max-width: 100%; height: auto; }
 .doc-link { margin-top: 14px; }
 .doc-link a { color: #a85f00; text-decoration: underline; margin-right: 24px; }
 
-/* ---------- Blank placeholder ---------- */
-.ph { background: var(--placeholder); width: 100%; }
-.ph.video { width: 48.7%; aspect-ratio: 1.35; }
+/* ---------- Video ---------- */
+.video { display: block; width: 48.7%; aspect-ratio: 16 / 9; border: 0; background: #000; }
 
 /* ---------- Smaller windows ---------- */
 @media (max-width: 1080px) {
@@ -118,7 +116,7 @@ img { display: block; max-width: 100%; height: auto; }
   .split > :first-child, .split > :last-child { width: 100%; }
   .split > :last-child { padding: 60px 8px 0; }
   .split > .photo + * { padding-top: 28px; }
-  .ph.video { width: 100%; }
+  .video { width: 100%; }
   .split > .pad { padding: 0 48px; }
 }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
@@ -199,8 +197,7 @@ img { display: block; max-width: 100%; height: auto; }
 <section class="page" data-page="final-presentation" data-title="Final Presentation" hidden>
   <div class="banner"><div class="wrap"><h1>Final Presentation</h1></div></div>
   <div class="wrap content">
-    <!-- VIDEO: final presentation goes here -->
-    <div class="ph video"></div>
+    <iframe class="video" src="https://www.youtube-nocookie.com/embed/JbEFG17h2YU" title="Final presentation video" loading="lazy" allow="encrypted-media; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
   </div>
 </section>
 
